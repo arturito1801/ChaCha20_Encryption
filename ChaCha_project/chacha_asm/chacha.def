@@ -1,0 +1,2 @@
+EXPORTS
+    chacha20_xor

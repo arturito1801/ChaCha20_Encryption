@@ -1,0 +1,3 @@
+﻿  Assembling chacha.asm...
+     Creating library C:\Users\Artur\git_\ChaCha20_Encryption\ChaCha_project\bin\x64\Debug\chacha_asm.lib and object C:\Users\Artur\git_\ChaCha20_Encryption\ChaCha_project\bin\x64\Debug\chacha_asm.exp
+  chacha_asm.vcxproj -> C:\Users\Artur\git_\ChaCha20_Encryption\ChaCha_project\bin\x64\Debug\chacha_asm.dll

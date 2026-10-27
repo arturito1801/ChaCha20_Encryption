@@ -1,0 +1,6 @@
+﻿  pch.cpp
+  chacha.cpp
+  dllmain.cpp
+  Generating Code...
+     Creating library C:\Users\Artur\git_\ChaCha20_Encryption\ChaCha_project\bin\x64\Debug\chacha_cpp.lib and object C:\Users\Artur\git_\ChaCha20_Encryption\ChaCha_project\bin\x64\Debug\chacha_cpp.exp
+  chacha_cpp.vcxproj -> C:\Users\Artur\git_\ChaCha20_Encryption\ChaCha_project\bin\x64\Debug\chacha_cpp.dll
