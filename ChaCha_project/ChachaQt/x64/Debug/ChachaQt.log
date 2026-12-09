@@ -1,7 +1,0 @@
-﻿   Qt/MSBuild: 3.5.0.0
-   Qt: 6.11.1
-  uic ChachaQt.ui
-  ChachaQt.cpp
-  main.cpp
-  moc_ChachaQt.cpp
-  ChachaQt.vcxproj -> C:\Users\Artur\git_\ChaCha20_Encryption\ChaCha_project\bin\x64\Debug\ChachaQt.exe

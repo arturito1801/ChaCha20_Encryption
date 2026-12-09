@@ -1,0 +1,17 @@
+.vs/
+[Bb]in/
+x64/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.tlog
+*.log
+*.enc
+*_decrypted.*
+report.txt
+report.csv

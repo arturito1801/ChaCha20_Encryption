@@ -1,2 +1,2 @@
 EXPORTS
-    chacha20_xor
+    chacha20_blocks
